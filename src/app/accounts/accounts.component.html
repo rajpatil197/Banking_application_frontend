@@ -1,0 +1,36 @@
+<div class="container mt-4">
+
+  <h2 class="text-center mb-4">Account List</h2>
+
+  <table class="table table-hover table-bordered table-striped text-center">
+    <thead class="table-dark">
+      <tr>
+        <th>Id</th>
+        <th>Name</th>
+        <th>Mobile No</th>
+        <th>Account Number</th>
+        <th>Email</th>
+        <th>Balance</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let account of accounts">
+        <td>{{ account.id }}</td>
+        <td>{{ account.name }}</td>
+        <td>{{ account.mob_no }}</td>
+        <td>{{ account.account_no }}</td>
+        <td>{{ account.email }}</td>
+        <td>{{ account.amount }}</td>
+
+        <td>
+          <button class="btn btn-success btn-sm me-2" (click)="deposite(account.id)" >Deposit</button>
+          <button class="btn btn-warning btn-sm me-2" (click)="withdraw(account.id)">Withdraw</button>
+          <button class="btn btn-danger btn-sm" (click)="deleteAccount(account.id)">Delete</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+</div>

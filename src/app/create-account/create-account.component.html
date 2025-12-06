@@ -1,0 +1,37 @@
+<div class="container mt-4">
+
+  <h2 class="text-center mb-4">Create Account</h2>
+
+  <form #accountForm="ngForm" (ngSubmit)="onSubmit()">
+
+    <div class="mb-3">
+      <label class="form-label">Name</label>
+      <input type="text" class="form-control" required [(ngModel)]="account.name" name="name">
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Email</label>
+      <input type="email" class="form-control" required [(ngModel)]="account.email" name="email">
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Mobile Number</label>
+      <input type="text" class="form-control" required [(ngModel)]="account.mob_no" name="mob_no">
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Account Number</label>
+      <input type="number" class="form-control" required [(ngModel)]="account.account_no" name="account_no">
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Initial Balance</label>
+      <input type="number" class="form-control" required [(ngModel)]="account.amount" name="balance">
+    </div>
+
+    <button type="submit" class="btn btn-success">
+      Create Account
+    </button>
+
+  </form>
+</div>

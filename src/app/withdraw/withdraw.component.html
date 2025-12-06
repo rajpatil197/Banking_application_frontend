@@ -1,0 +1,16 @@
+<div class="container mt-4">
+  <h2 class="text-center mb-4">Withdraw Money</h2>
+
+  <form #withdrawForm="ngForm" (ngSubmit)="onSubmit()">
+
+    <!-- Withdraw Amount -->
+    <div class="mb-3">
+      <label class="form-label">Withdraw Amount</label>
+      <input type="number" class="form-control" name="amount" [(ngModel)]="account.amount" required>
+    </div>
+
+    <button class="btn btn-warning w-100" [disabled]="!withdrawForm.valid">
+      Withdraw
+    </button>
+  </form>
+</div>

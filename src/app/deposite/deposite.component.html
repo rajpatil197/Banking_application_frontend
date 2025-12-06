@@ -1,0 +1,16 @@
+<div class="container mt-4">
+  <h2 class="text-center mb-4">Deposit Money</h2>
+
+  <form #depositForm="ngForm" (ngSubmit)="onSubmit()">
+
+
+    <div class="mb-3">
+      <label class="form-label">Deposit Amount</label>
+      <input type="number" class="form-control" name="amount" [(ngModel)]="account.amount" required>
+    </div>
+
+    <button class="btn btn-success w-100" [disabled]="!depositForm.valid">
+      Deposit
+    </button>
+  </form>
+</div>
